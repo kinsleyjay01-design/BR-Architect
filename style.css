@@ -1,0 +1,263 @@
+*{
+    padding: 0px; 
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: Verdana, sans-serif;;
+}
+.Head-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 10vh;
+    padding: 0px 30px;
+    box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.226);
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.Right-title ul{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.Left-title h3{
+    font-weight: 400;
+    letter-spacing: 3px;
+    font-size: 15px;
+}
+.Left-title span{
+    font-weight: bold;
+}
+.Right-title ul li a{
+    color: black;
+    letter-spacing: 3px;
+}
+.Hero-container{
+    background-image: url(./Asset/architect.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    /* margin: 0px 8px; */
+}
+.Hero-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.Hero-text h3{
+    font-weight: 500;
+    font-size: 35px;
+    letter-spacing: 3px;
+    color: white;
+}
+.Hero-text h3 #span{
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.771);
+    padding: 10px;
+}
+.Project-container h3{
+    font-weight: 300;
+    font-size: 20px;
+    padding: 30px 0;
+    margin: 35px;
+    border-bottom: 1px solid grey;
+}
+.Project-image{
+    margin: 0px 30px;
+}
+.Top-image{
+    display: flex;
+    gap: 15px;
+    padding: 0px 0px 10px 0px;
+}
+.image1{
+    width: 25%;
+    position: relative;
+}
+.image1 img{
+    width: 100%;
+}
+.image1 h2{
+    position: absolute;
+    top: 0;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+}
+.Down-image{
+    display: flex;
+    gap: 15px;
+}
+.second-image1{
+    width: 25%;
+    position: relative;
+}
+.second-image1 img{
+    width: 100%;
+}
+.second-image1 h2{
+     position: absolute;
+    top: 0;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+}
+.About-image{
+    display: flex;
+    gap: 15px;
+    margin: 30px;
+}
+.Aboutimage1{
+     width: 25%;
+    position: relative;
+}
+.Aboutimage1 img{
+    width: 100%;
+}
+.About-container{  
+ justify-content: center;
+ padding: 50px 0px 0px 0px;
+}
+
+.About-container h2{
+    font-weight: 20;
+    font-size: 25px;
+    padding: 30px 30px 30px 30px;
+   
+}
+.Text-container h4{
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 1px;
+    padding: 0px 30px 30px 30px;
+}
+.About-image h3{
+    padding: 18px 0px;
+    font-weight: 20;
+    font-size: 25px;
+}
+.title-tag{
+    padding-bottom: 18px;
+    font-weight: 200;
+    font-size: 15px;
+    color: darkgray;
+}
+
+.Aboutimage1 p{
+    padding-bottom: 18px;
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+.contact-button{
+    color: black;
+    background-color: #f1f1f1;
+    border: none;
+    display: block;
+    width: 100%;
+    padding: 10px 10px
+    
+}
+.contact-button:hover{
+    background-color: grey;
+}
+.Contact-container h3{
+    padding-left: 30px;
+    padding-bottom: 25px;
+    font-weight: 200;
+    font-size: 20px;
+}
+.Contact-container p{
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+.contact-form{
+    padding: 0px 30px;
+}
+.contact-form input{
+    /* padding-left: 30px; */
+    width: 100%;
+    padding: 10px;
+}
+.Form-button button{
+    /* padding-left: 30px; */
+    width: 10%;
+    padding: 10px;
+    margin: 30px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+.Form-button button:hover{
+    background-color: grey;
+    color: black;
+    
+}
+.Map{
+    background-image: url(./Asset/map.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    margin: 0 30px;
+   margin-bottom: 5px;
+}
+.Footer-container{
+    background-color: black;
+    color: white;
+    height: 13vh;
+}
+.Footer-container p{
+    text-align: center;
+    padding-top: 30px;
+}
+.Footer-container a{
+    color: white;
+    text-decoration: underline;
+}
+.Footer-container a:hover{
+    color: green;
+}
+
+
+@media screen and (max-width:768px) {
+    .Right-title ul{
+        display: none;
+    }
+    .Hero-text #spa{
+        display: none;
+    }
+    .Hero-container{
+        height: 50vh;
+    }
+    .Hero-text{
+        height: 50vh;
+    }
+    .Top-image{
+        flex-direction: column;
+    }
+    .image1{
+        width: 100%;
+    }
+    .Down-image{
+        flex-direction: column;
+    }
+    .second-image1{
+        width: 100%;
+    }
+    .About-image{
+        flex-direction: column;
+    }
+    .Aboutimage1{
+        width: 100%;
+    }
+    .Form-button button{
+        width: 50%;
+    }
+    .Map{
+        height: 30vh;
+    }
+}
